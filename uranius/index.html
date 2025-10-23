@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уран - Ледяной гигант</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Первая страница -->
+    <div id="page1" class="page active">
+        <div class="content">
+            <h1 class="title">УРАН</h1>
+            <p class="subtitle">Ледяной гигант Солнечной системы</p>
+            <button id="exploreBtn" class="btn">Исследовать</button>
+        </div>
+        <div class="uranus-container">
+            <div class="uranus-3d">
+                <div class="planet-texture"></div>
+                <div class="ring"></div>
+                <div class="glow"></div>
+            </div>
+        </div>
+        <div class="stars"></div>
+    </div>
+
+    <!-- Вторая страница -->
+    <div id="page2" class="page">
+        <div class="content">
+            <h2>Характеристики Урана</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Диаметр</h3>
+                    <p>51 118 км</p>
+                </div>
+                <div class="info-card">
+                    <h3>Масса</h3>
+                    <p>14.5 земных</p>
+                </div>
+                <div class="info-card">
+                    <h3>Температура</h3>
+                    <p>-224°C</p>
+                </div>
+                <div class="info-card">
+                    <h3>Год</h3>
+                    <p>84 земных года</p>
+                </div>
+            </div>
+            <button class="btn next-btn" data-next="page3">Далее</button>
+        </div>
+    </div>
+
+    <!-- Третья страница -->
+    <div id="page3" class="page">
+        <div class="content">
+            <h2>Уникальные особенности</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>⚡ Боковое вращение</h3>
+                    <p>Уран вращается вокруг своей оси, "лёжа на боку" - ось вращения наклонена на 98 градусов</p>
+                </div>
+                <div class="feature">
+                    <h3>💎 Ледяная мантия</h3>
+                    <p>Состоит из воды, аммиака и метанового льда, покрывающего небольшое каменное ядро</p>
+                </div>
+                <div class="feature">
+                    <h3>🌀 Кольцевая система</h3>
+                    <p>Имеет 13 слабых колец, состоящих из тёмных частиц</p>
+                </div>
+            </div>
+            <button class="btn next-btn" data-next="page4">Далее</button>
+        </div>
+    </div>
+
+    <!-- Четвертая страница -->
+    <div id="page4" class="page">
+        <div class="content">
+            <h2>История открытия</h2>
+            <div class="history">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="year">1781</div>
+                        <div class="event">Открыт Уильямом Гершелем</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">1977</div>
+                        <div class="event">Обнаружена система колец</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="year">1986</div>
+                        <div class="event">Пролёт Voyager 2</div>
+                    </div>
+                </div>
+            </div>
+            <button class="btn next-btn" data-next="page5">Далее</button>
+        </div>
+    </div>
+
+    <!-- Последняя страница -->
+    <div id="page5" class="page">
+        <div class="content">
+            <h2>Исследование завершено</h2>
+            <p>Уран остаётся одной из самых загадочных планет нашей системы, ожидающей новых исследований</p>
+            <button class="btn" id="restartBtn">Начать заново</button>
+        </div>
+    </div>
+
+    <!-- Навигация -->
+    <div class="navigation">
+        <div class="nav-dots">
+            <span class="dot active" data-page="page1"></span>
+            <span class="dot" data-page="page2"></span>
+            <span class="dot" data-page="page3"></span>
+            <span class="dot" data-page="page4"></span>
+            <span class="dot" data-page="page5"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
